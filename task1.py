@@ -1,7 +1,7 @@
 # task1.py - LEGB Scope Investigation
 
 GLOBAL_VAR = "GLOBAL_ALPHA"  # Global scope value
-
+print('Hello World')
 
 def investigate_legb():
     """Demonstrate the LEGB scope resolution order in Python."""
